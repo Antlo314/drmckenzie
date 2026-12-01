@@ -76,8 +76,74 @@
     </div>
     <div class="rule"></div>
     <div class="cta-row" data-reveal>
-      <a class="btn btn--solid" href="mailto:info@kemberlymckenzie.com?subject=KEM%20Consulting%20enquiry&amp;body=Name%3A%0AOrganization%3A%0AServices%20of%20interest%3A%0A">Get Started</a>
+      <a class="btn btn--solid" href="#consulting-form">Get Started</a>
     </div>
+  </div>
+</section>
+<section class="sec" data-theme-section="shop" style="padding-top:0">
+  <div class="wrap narrow">
+    <p class="kicker" data-reveal>GET STARTED</p>
+    <h2 class="h-serif" data-reveal>Tell us about your <em>team</em>.</h2>
+    <form class="site-form" id="consulting-form" action="https://formsubmit.co/info@kemberlymckenzie.com" method="POST" data-reveal>
+      <input type="hidden" name="_subject" value="KEM Consulting inquiry">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://www.kemberlymckenzie.com/thank-you">
+      <input type="text" name="_honey" class="form-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-row">
+        <label>Name <input name="Name" type="text" required autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <div class="form-row">
+        <label>Phone <input name="Phone" type="tel" autocomplete="tel"></label>
+        <label>Best way to reach you <select name="Preferred contact">
+          <option value="">Choose one</option>
+          <option>Email</option>
+          <option>Phone</option>
+          <option>Text</option>
+        </select></label>
+      </div>
+      <div class="form-row">
+        <label>Organization <input name="Organization" type="text" autocomplete="organization"></label>
+        <label>Type of organization <select name="Organization type">
+          <option value="">Choose one</option>
+          <option>Business</option>
+          <option>Government agency</option>
+          <option>Non-profit</option>
+          <option>Church or ministry</option>
+          <option>School</option>
+          <option>Individual</option>
+          <option>Other</option>
+        </select></label>
+      </div>
+      <fieldset class="form-checks">
+        <legend>Trainings and services you’re interested in</legend>
+        <div>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Anger Management Skills"> Anger Management Skills</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Conflict Resolution / Problem-solving"> Conflict Resolution / Problem-solving</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Decision Making"> Decision Making</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Diversity / Cultural Awareness"> Diversity / Cultural Awareness</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Effective Communication Styles"> Effective Communication Styles</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Leadership Skills"> Leadership Skills</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Learning Styles"> Learning Styles</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Stress Management"> Stress Management</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Time Management"> Time Management</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Budget Planning"> Budget Planning</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Motivational Speaking"> Motivational Speaking</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Personal and Professional Development"> Personal and Professional Development</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Staff Orientation"> Staff Orientation</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Strategic Planning"> Strategic Planning</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="Team Building"> Team Building</label>
+          <label class="form-check"><input type="checkbox" name="Interested in[]" value="True Colors Workshop"> True Colors Workshop</label>
+        </div>
+      </fieldset>
+      <div class="form-row">
+        <label>How many people? <input name="Group size" type="text" inputmode="numeric"></label>
+        <label>Preferred dates <input name="Preferred dates" type="text"></label>
+      </div>
+      <label>What do you need help with? <textarea name="Needs" rows="4" required></textarea></label>
+      <button class="btn btn--solid" type="submit">Send Inquiry</button>
+      <p class="form-note">Your details go straight to Dr. Kem’s office, and you’ll hear back by email.</p>
+    </form>
   </div>
 </section>
 </main>

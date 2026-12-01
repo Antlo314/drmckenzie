@@ -249,7 +249,7 @@
         <img alt="" loading="lazy">
         <p class="product-admin-name"></p>
         <label class="product-admin-price">Price <input data-field="price" maxlength="12" inputmode="decimal"></label>
-        <label class="product-admin-url">Checkout link <input data-field="url" type="url" maxlength="500" placeholder="Order by email"></label>
+        <label class="product-admin-url">Checkout link <input data-field="url" type="url" maxlength="500" placeholder="Uses the order form"></label>
         <label class="check-label"><input type="checkbox" data-field="soldOut"> Sold out</label>
         <label class="check-label"><input type="checkbox" data-field="hidden"> Hide</label>`;
       row.querySelector('img').src = product.image;

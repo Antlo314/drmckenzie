@@ -11,22 +11,20 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.classList.remove('no-js');   // CSS only hides reveals once JS can show them
 
-  const application = document.querySelector('[data-coaching-application]');
-  if (application) {
-    application.hidden = false;
-    const chosen = new URLSearchParams(location.search).get('package');
-    if (chosen) application.elements.package.value = chosen.slice(0, 80);
-    application.addEventListener('submit', event => {
-      event.preventDefault();
-      const fields = new FormData(application);
-      const body = [
-        `Name: ${fields.get('name')}`,
-        `Coaching package: ${fields.get('package')}`,
-        `Coaching goals: ${fields.get('goals')}`,
-      ].join('\r\n');
-      location.href = `mailto:${window.__drkemEmail || 'info@kemberlymckenzie.com'}?subject=KEM%20Coaching%20application&body=${encodeURIComponent(body)}`;
-    });
-  }
+  // Buttons that lead to a form on the same page jump straight to it (the shop
+  // form is far below the products). Choosing a shop item fills in the order form.
+  const orderItem = document.querySelector('[data-order-item]');
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    const form = link && document.getElementById(link.getAttribute('href').slice(1));
+    if (!form || form.tagName !== 'FORM') return;
+    event.preventDefault();
+    const name = link.matches('.product') && link.querySelector('.product-name')?.textContent.trim();
+    if (name && orderItem) orderItem.value = name;
+    history.replaceState(null, '', link.getAttribute('href'));
+    form.scrollIntoView({ behavior: 'instant', block: 'start' });
+  });
+
 
   // ------------------------------------------------ theme per section
   const themed = document.querySelectorAll('[data-theme-section]');

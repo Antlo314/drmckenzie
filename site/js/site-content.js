@@ -54,6 +54,9 @@
       link.href = 'mailto:' + email + (query ? '?' + query : '');
       if (link.textContent.trim().toLowerCase() === defaultEmail) link.textContent = email;
     }
+    for (const form of document.querySelectorAll('form[action^="https://formsubmit.co/"]')) {
+      form.action = 'https://formsubmit.co/' + encodeURIComponent(email);
+    }
   }
   const phone = content.contact?.phone;
   if (phone) {
