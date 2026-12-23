@@ -22,6 +22,7 @@ html .cape {
 .ct-h em, .ct-h3 em { font-family: var(--font-soft); font-style: italic; font-weight: 400; color: var(--g); }
 .ct-h3 { font-family: var(--font-serif); font-weight: 600; font-size: clamp(27px, 3.2vw, 38px); line-height: 1.12; }
 .ct-fine { font-size: 15px; color: var(--muted); }
+.ct-pay-note { margin-top: 16px; }
 
 /* headings rise word by word out of a mask (js/retreat.js wraps the words) */
 .w { display: inline-block; clip-path: inset(-.1em -.14em -.22em); }
