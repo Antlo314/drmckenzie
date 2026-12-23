@@ -59,6 +59,24 @@
 </section>
 <section class="sec" data-theme-section="mym" style="padding-top:0">
   <div class="wrap" data-events="all">
+    <article class="event-retreat">
+      <figure class="retreat-flyer">
+        <a href="/assets/img/retreat-2027-flyer-passcode.webp" target="_blank" rel="noopener" aria-label="Open the retreat flyer full size">
+          <img src="/assets/img/retreat-2027-flyer-passcode.webp" alt="Mind Your Mind International Mental Wellness Retreat flyer: Cape Town, South Africa, October 9 to 18, 2027, with the free Zoom interest meeting dates, meeting ID and passcode" width="1080" height="1350">
+        </a>
+        <figcaption>Tap the flyer to see it full size</figcaption>
+      </figure>
+      <div class="event-retreat-copy">
+        <h2 class="h-serif">Mind Your Mind <em>The South African Experience 2027</em></h2>
+        <p><strong>October 9–18, 2027</strong><br>Cape Town, South Africa</p>
+        <p>An international mental wellness retreat hosted by Dr. Kemberly E. McKenzie, “Your Mind Doctor.”</p>
+        <p data-until="2027-01-14T21:00:00-05:00">Free Zoom interest meetings run December 29 to January 14.</p>
+        <div class="cta-row">
+          <a class="btn btn--solid" href="/mind-your-mind#cape-town">Retreat Details</a>
+          <a class="btn btn--line" href="https://forms.gle/8rkksGS92nEap25f6" target="_blank" rel="noopener">Register Now</a>
+        </div>
+      </div>
+    </article>
     <p data-events-message role="status">Loading events…</p>
     <div data-event-list></div>
     <p><a class="link-arrow" href="/mind-your-mind/">Explore Mind Your Mind and past replays</a></p>
@@ -81,6 +99,17 @@
   </div>
 </footer>
 
+<script>
+// Once the last interest meeting is over, the flyer without dates takes over.
+(() => {
+  const line = document.querySelector('.event-retreat [data-until]');
+  if (Date.now() < Date.parse(line.dataset.until)) return;
+  line.hidden = true;
+  const img = document.querySelector('.event-retreat img');
+  img.src = img.parentElement.href = '/assets/img/retreat-2027-flyer.webp';
+  img.alt = 'Mind Your Mind International Mental Wellness Retreat flyer: Cape Town, South Africa, October 9 to 18, 2027';
+})();
+</script>
 <script src="/js/gl.js"></script>
 <script src="/js/main.js"></script>
 <script src="/js/site-content.js" defer></script>

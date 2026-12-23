@@ -297,6 +297,7 @@ html .cape {
 .ct-host-copy { background: #fff; border-radius: 20px; padding: clamp(22px, 2.600vw, 38px); box-shadow: 0 24px 60px -30px rgba(0,20,80,.5); }
 .ct-host-copy .ct-h { font-size: clamp(31px, 2.700vw, 40px); line-height: 1.12; }
 .ct-host-copy p { margin-top: 12px; font-weight: 500; font-size: 18px; }
+.ct-host-copy .ct-tag { display: inline-block; margin-top: 16px; padding: 6px 20px; border: 2px solid #007749; border-radius: 99px; color: #00563A; font-family: var(--font-soft); font-style: italic; font-weight: 600; font-size: 20px; }
 .ct-flyer a { display: block; perspective: 900px; }
 .ct-flyer img { transition: transform .35s ease-out; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); box-shadow: 0 30px 60px -28px rgba(0,20,80,.6); }
 .ct-flyer figcaption { background: #fff; border-radius: 99px; padding: 4px 14px; display: inline-block; font-size: 15px; }
