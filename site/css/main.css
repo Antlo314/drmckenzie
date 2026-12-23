@@ -696,3 +696,93 @@ html[data-site-palette] .btn.btn--book {
 .site-form button { justify-self: start; }
 .site-form .form-note { margin: 0; color: var(--muted); font-size: 13.5px; }
 .site-form .form-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* ---------------------------------------------------------- Cape Town retreat 2027
+   South African flag colors on white, as Dr. Kem asked (Dec 21). The section
+   sets its own accents, so the published palette doesn't recolor it. */
+html .retreat {
+  --accent: #007749; --accent-2: #002395; --hot: #007749;
+  --text: #10151c; --muted: #4a5560; --card: #fff; --card-line: rgba(16,21,28,.14);
+  background: #fff; color: var(--text); padding-top: clamp(96px, 13vh, 150px); overflow: hidden;
+}
+.retreat-ribbon { position: absolute; top: 0; left: 0; width: 100%; height: 60px; }
+.retreat-ribbon path { fill: none; stroke-width: 9; vector-effect: non-scaling-stroke; }
+.retreat-top { align-items: center; }
+.retreat-when { font-family: var(--font-soft); font-size: clamp(20px, 2.2vw, 26px); line-height: 1.35; color: #002395; margin-bottom: 18px; }
+.retreat-when strong { font-weight: 600; }
+.retreat-host { font-weight: 500; }
+.retreat-flyer { margin: 0; width: min(100%, 460px); justify-self: center; text-align: center; }
+.retreat-flyer img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--card-line); box-shadow: var(--shadow); }
+.retreat-flyer figcaption { margin-top: 12px; font-size: 14px; color: var(--muted); }
+
+.btn.btn--retreat { background: #007749; color: #fff; }
+.btn.btn--retreat:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -12px rgba(16,21,28,.5); }
+.btn.btn--retreat-pay { background: #002395; }
+.btn.btn--retreat-gold { background: #FFB81C; color: #10151c; }
+.btn.btn--retreat-white { background: #fff; color: #002395; }
+
+.retreat-facts { display: grid; grid-template-columns: repeat(4, 1fr); margin: clamp(44px, 7vh, 72px) 0; border-block: 3px solid #FFB81C; }
+.retreat-facts div { padding: 20px 18px; }
+.retreat-facts div + div { border-left: 1px solid var(--card-line); }
+.retreat-facts dt { font-size: 14px; color: var(--muted); }
+.retreat-facts dd { font-size: clamp(18px, 1.9vw, 22px); font-weight: 600; line-height: 1.3; }
+
+.retreat h3 { font-family: var(--font-serif); font-size: clamp(25px, 2.8vw, 33px); font-weight: 600; line-height: 1.15; }
+.retreat-meetings { background: #002395; color: #fff; border-radius: 22px; padding: clamp(24px, 4vw, 44px); }
+.retreat-meetings[hidden], .retreat-meetings li[hidden] { display: none; }
+.retreat-meetings-head p { margin-top: 8px; }
+.retreat-meetings ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 24px 0; }
+.retreat-meetings li { background: #fff; color: #10151c; border-radius: 14px; padding: 16px 18px; display: grid; gap: 2px; border-top: 6px solid #FFB81C; }
+.retreat-meetings li span { font-size: 14px; color: #4a5560; }
+.retreat-meetings li strong { font-size: 20px; font-weight: 600; line-height: 1.25; }
+.retreat-meetings li em { font-style: normal; font-weight: 600; color: #b3261f; }
+.retreat-join { display: flex; align-items: center; gap: 14px 22px; flex-wrap: wrap; font-size: 15px; }
+
+.retreat-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 80px); margin: clamp(48px, 8vh, 84px) 0; }
+.retreat-pair > div > h3 { margin-bottom: 16px; }
+.retreat-list { list-style: none; display: grid; gap: 12px; margin-bottom: 38px; }
+.retreat-list li { position: relative; padding-left: 30px; }
+.retreat-list li::before { content: ""; position: absolute; left: 3px; top: .36em; width: 7px; height: 13px; border: solid #007749; border-width: 0 3px 3px 0; transform: rotate(42deg); }
+.retreat-price { font-size: clamp(32px, 4vw, 46px); font-weight: 600; line-height: 1.15; letter-spacing: -.01em; color: #007749; }
+.retreat-fine { font-size: 14.5px; color: var(--muted); }
+.retreat-dates { list-style: none; margin-top: 26px; }
+.retreat-dates li { display: grid; grid-template-columns: 170px 1fr; gap: 4px 18px; padding: 14px 0; border-top: 1px solid var(--card-line); }
+.retreat-dates strong { font-weight: 600; color: #002395; }
+
+.retreat-close { background: #007749; color: #fff; text-align: center; border-radius: 22px; padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 44px); }
+.retreat-close-line { font-family: var(--font-serif); font-weight: 600; font-size: clamp(26px, 3.6vw, 42px); line-height: 1.15; text-wrap: balance; }
+.retreat-close-line em { font-family: var(--font-soft); font-weight: 400; color: #FFB81C; }
+.sec .retreat-close .cta-row + p { margin-top: 24px; }
+.retreat-close a:not(.btn) { color: #fff; }
+
+/* Homepage pointer: the retreat flyer's QR code opens /#mym. */
+.retreat-callout {
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; justify-content: space-between; gap: 22px 34px;
+  margin-bottom: clamp(44px, 7vh, 72px); padding: clamp(24px, 3.4vw, 36px) clamp(24px, 3.4vw, 36px) calc(clamp(24px, 3.4vw, 36px) + 8px);
+  background: #fff; color: #10151c; text-decoration: none; border-radius: 20px; box-shadow: var(--shadow);
+}
+.retreat-callout::after {
+  content: ""; position: absolute; inset: auto 0 0; height: 8px;
+  background: linear-gradient(90deg, #DE3831 0 25%, #FFB81C 0 50%, #007749 0 75%, #002395 0);
+}
+.retreat-callout-copy { display: grid; gap: 6px; }
+.retreat-callout-kicker { color: #007749; font-weight: 600; font-size: 15px; }
+.retreat-callout strong { font-family: var(--font-serif); font-size: clamp(23px, 2.8vw, 32px); font-weight: 600; line-height: 1.18; }
+.retreat-callout .btn { flex: none; }
+
+@media (max-width: 960px) {
+  .retreat-pair { grid-template-columns: 1fr; }
+  .retreat-callout { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 700px) {
+  .retreat-facts { grid-template-columns: 1fr 1fr; }
+  .retreat-facts div { padding: 16px 12px; }
+  .retreat-facts div:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .retreat-facts div:nth-child(n+3) { border-top: 1px solid var(--card-line); }
+  .retreat-meetings ul { grid-template-columns: 1fr; gap: 10px; }
+  .retreat-meetings li { grid-template-columns: 1fr auto; align-items: baseline; }
+  .retreat-meetings li span { grid-column: 1 / -1; }
+  .retreat-dates li { grid-template-columns: 1fr; }
+  .retreat .cta-row .btn, .retreat-join .btn, .retreat-callout .btn { width: 100%; }
+}

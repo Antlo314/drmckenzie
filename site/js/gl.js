@@ -177,6 +177,8 @@ void main(){
   let tLast = 0;
   function frame(schedule = true) {
     if (!running) return;
+    // the retreat section covers this background, so rest while it fills the screen
+    if (window.__glRest && schedule && !reduced) { requestAnimationFrame(frame); return; }
     // recover from zero-size init (hidden/background tab at load)
     const wantW = Math.max(2, Math.round(innerWidth * Math.min(devicePixelRatio || 1, 1.5) * 0.5));
     if (canvas.width !== wantW) resize();
