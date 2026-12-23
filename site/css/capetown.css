@@ -349,7 +349,7 @@ html .cape {
   .ct-more { height: 300svh; }
   .ct-more-ribbon path { stroke-width: 15; }
   .ct-tickets { grid-template-columns: 1fr; gap: 12px; }
-  .ct-tickets li:not([hidden]) { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; padding: 16px 18px; }
+  .ct-tickets li:not([hidden]) { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 14px; padding: 16px 18px; }
   .ct-tickets span { flex: 0 0 100%; }
   .ct-tickets b { margin-top: 8px; }
   .ct-icons { grid-template-columns: 1fr; gap: 14px; }
